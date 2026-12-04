@@ -16,6 +16,7 @@ Chemical engineering student at **MIT-WPU, Pune** who builds software: interacti
 
 ### 🧰 Tools
 **Use:** Python · JavaScript · HTML · CSS · SQL · Git
+
 **Learning:** React · TypeScript · Tailwind CSS
 
 ### 📫 Reach me
